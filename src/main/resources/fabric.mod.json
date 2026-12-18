@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "maksazeroinput",
+  "version": "${version}",
+  "name": "Maksai Zero Input",
+  "description": "Zero input delay: raw mouse motion, sub-frame input polling, pre-attack raycast, SnapTap SOCD, zero jump delay, zero attack penalty, instant camera/FOV and TCP_NODELAY. Client-side Fabric mod for Minecraft 1.21.10–1.21.11.",
+  "license": "MIT",
+  "icon": "assets/maksazeroinput/icon.png",
+  "authors": [
+    "VixoStudio"
+  ],
+  "contact": {
+    "homepage": "https://github.com/VixoStudio/MaksaiZeroInput",
+    "sources": "https://github.com/VixoStudio/MaksaiZeroInput",
+    "issues": "https://discord.gg/ChRFmkpjKT"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.maksaidev.zeroinput.MaksaiZeroInputMod"
+    ]
+  },
+  "mixins": [
+    "makszeroinput.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "${mc_dependency}",
+    "java": ">=21"
+  }
+}
